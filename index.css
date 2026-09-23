@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand: #16324f;
+    --safe: #0b6e4f;
+    --alert: #c83226;
+    --warn: #d97706;
+    --parchment: #faf7ee;
+  }
+
+  body {
+    background-color: var(--parchment);
+    color: #0f172a;
+    font-family: 'Noto Sans', 'Noto Sans Devanagari', system-ui, sans-serif;
+  }
+}
+
+.font-serif {
+  font-family: 'Source Serif 4', 'Noto Sans Devanagari', Georgia, serif;
+}
+
+.shadow-chunky {
+  box-shadow: 0 4px 0 #16324f;
+}
+
+.shadow-chunky-amber {
+  box-shadow: 0 4px 0 #b45309;
+}
+
+.shadow-chunky-red {
+  box-shadow: 0 4px 0 #991b1b;
+}
+
+.shadow-chunky-green {
+  box-shadow: 0 4px 0 #065f46;
+}
+
+.shadow-card {
+  box-shadow: 0 5px 0 #cbd5e1, 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+}
+
+.shadow-card-hover {
+  box-shadow: 0 6px 0 #16324f, 0 12px 20px -3px rgba(22, 50, 79, 0.15);
+}
+
+.tap-scale {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tap-scale:hover {
+  transform: translateY(-2px);
+}
+
+.tap-scale:active {
+  transform: translateY(1px);
+}
+

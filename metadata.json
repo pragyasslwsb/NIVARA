@@ -1,0 +1,6 @@
+{
+  "name": "NIVARA - Ask Mitra AI Banking Assistant",
+  "description": "Smart, context-aware AI banking agent & chatbot for Indian banking terms, fraud safety, and financial guidance in English, Hindi, and Hinglish.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
